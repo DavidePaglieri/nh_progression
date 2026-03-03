@@ -1,0 +1,2222 @@
+{
+    "Dlvl:1": {
+        "ascended": 18008,
+        "count": 1432361
+    },
+    "Dlvl:2": {
+        "ascended": 18007,
+        "count": 1169873
+    },
+    "Dlvl:3": {
+        "ascended": 18005,
+        "count": 1026538
+    },
+    "Dlvl:4": {
+        "ascended": 18006,
+        "count": 848484
+    },
+    "Dlvl:5": {
+        "ascended": 18006,
+        "count": 679922
+    },
+    "Dlvl:6": {
+        "ascended": 18005,
+        "count": 508204
+    },
+    "Dlvl:7": {
+        "ascended": 18005,
+        "count": 371536
+    },
+    "Dlvl:8": {
+        "ascended": 18004,
+        "count": 258748
+    },
+    "Dlvl:9": {
+        "ascended": 18005,
+        "count": 184271
+    },
+    "Dlvl:10": {
+        "ascended": 18003,
+        "count": 143352
+    },
+    "Dlvl:11": {
+        "ascended": 18002,
+        "count": 111628
+    },
+    "Dlvl:12": {
+        "ascended": 18001,
+        "count": 87329
+    },
+    "Dlvl:13": {
+        "ascended": 18000,
+        "count": 70147
+    },
+    "Dlvl:14": {
+        "ascended": 17997,
+        "count": 61534
+    },
+    "Dlvl:15": {
+        "ascended": 13467,
+        "count": 43609
+    },
+    "Dlvl:16": {
+        "ascended": 13470,
+        "count": 41458
+    },
+    "Dlvl:17": {
+        "ascended": 13545,
+        "count": 39829
+    },
+    "Dlvl:18": {
+        "ascended": 13543,
+        "count": 38404
+    },
+    "Dlvl:19": {
+        "ascended": 17997,
+        "count": 49241
+    },
+    "Dlvl:20": {
+        "ascended": 17994,
+        "count": 47483
+    },
+    "Dlvl:21": {
+        "ascended": 17993,
+        "count": 45791
+    },
+    "Dlvl:22": {
+        "ascended": 17996,
+        "count": 44073
+    },
+    "Dlvl:23": {
+        "ascended": 17992,
+        "count": 42251
+    },
+    "Dlvl:24": {
+        "ascended": 17988,
+        "count": 40406
+    },
+    "Dlvl:25": {
+        "ascended": 17990,
+        "count": 38574
+    },
+    "Dlvl:26": {
+        "ascended": 17990,
+        "count": 35500
+    },
+    "Dlvl:27": {
+        "ascended": 17990,
+        "count": 32452
+    },
+    "Dlvl:28": {
+        "ascended": 17991,
+        "count": 29907
+    },
+    "Dlvl:29": {
+        "ascended": 17989,
+        "count": 27825
+    },
+    "Dlvl:30": {
+        "ascended": 17981,
+        "count": 26010
+    },
+    "Dlvl:31": {
+        "ascended": 17975,
+        "count": 25313
+    },
+    "Dlvl:32": {
+        "ascended": 17972,
+        "count": 25043
+    },
+    "Dlvl:33": {
+        "ascended": 17974,
+        "count": 24853
+    },
+    "Dlvl:34": {
+        "ascended": 17975,
+        "count": 24676
+    },
+    "Dlvl:35": {
+        "ascended": 17975,
+        "count": 24530
+    },
+    "Dlvl:36": {
+        "ascended": 17977,
+        "count": 24397
+    },
+    "Dlvl:37": {
+        "ascended": 17977,
+        "count": 24223
+    },
+    "Dlvl:38": {
+        "ascended": 17976,
+        "count": 24060
+    },
+    "Dlvl:39": {
+        "ascended": 17978,
+        "count": 23852
+    },
+    "Dlvl:40": {
+        "ascended": 17975,
+        "count": 23619
+    },
+    "Dlvl:41": {
+        "ascended": 17975,
+        "count": 23423
+    },
+    "Dlvl:42": {
+        "ascended": 17973,
+        "count": 23265
+    },
+    "Dlvl:43": {
+        "ascended": 17968,
+        "count": 23120
+    },
+    "Dlvl:44": {
+        "ascended": 17965,
+        "count": 22995
+    },
+    "Dlvl:45": {
+        "ascended": 17968,
+        "count": 22863
+    },
+    "Dlvl:46": {
+        "ascended": 17241,
+        "count": 21851
+    },
+    "Dlvl:47": {
+        "ascended": 15796,
+        "count": 19920
+    },
+    "Dlvl:48": {
+        "ascended": 13641,
+        "count": 17121
+    },
+    "Dlvl:49": {
+        "ascended": 10768,
+        "count": 13429
+    },
+    "Dlvl:50": {
+        "ascended": 7170,
+        "count": 8887
+    },
+    "Astral Plane": {
+        "ascended": 17985,
+        "count": 20564
+    },
+    "Home 1": {
+        "ascended": 17930,
+        "count": 48974
+    },
+    "Home 2": {
+        "ascended": 17804,
+        "count": 32597
+    },
+    "Home 3": {
+        "ascended": 17780,
+        "count": 32367
+    },
+    "Home 4": {
+        "ascended": 17776,
+        "count": 31683
+    },
+    "Home 5": {
+        "ascended": 17841,
+        "count": 31545
+    },
+    "Welcome to experience level 1": {
+        "ascended": 17984,
+        "count": 1432361
+    },
+    "Welcome to experience level 2": {
+        "ascended": 17752,
+        "count": 960689
+    },
+    "Welcome to experience level 3": {
+        "ascended": 17365,
+        "count": 834389
+    },
+    "Welcome to experience level 4": {
+        "ascended": 17127,
+        "count": 708895
+    },
+    "Welcome to experience level 5": {
+        "ascended": 17110,
+        "count": 587791
+    },
+    "Welcome to experience level 6": {
+        "ascended": 17086,
+        "count": 463191
+    },
+    "Welcome to experience level 7": {
+        "ascended": 17064,
+        "count": 336181
+    },
+    "Welcome to experience level 8": {
+        "ascended": 17058,
+        "count": 228856
+    },
+    "Welcome to experience level 9": {
+        "ascended": 16928,
+        "count": 144622
+    },
+    "Welcome to experience level 10": {
+        "ascended": 16775,
+        "count": 93663
+    },
+    "Welcome to experience level 11": {
+        "ascended": 16454,
+        "count": 64575
+    },
+    "Welcome to experience level 12": {
+        "ascended": 16051,
+        "count": 48252
+    },
+    "Welcome to experience level 13": {
+        "ascended": 15921,
+        "count": 38417
+    },
+    "Welcome to experience level 14": {
+        "ascended": 16287,
+        "count": 32967
+    },
+    "Welcome to experience level 15": {
+        "ascended": 15593,
+        "count": 26983
+    },
+    "Welcome to experience level 16": {
+        "ascended": 14367,
+        "count": 22946
+    },
+    "Welcome to experience level 17": {
+        "ascended": 12913,
+        "count": 19676
+    },
+    "Welcome to experience level 18": {
+        "ascended": 11623,
+        "count": 17067
+    },
+    "Welcome to experience level 19": {
+        "ascended": 10389,
+        "count": 14809
+    },
+    "Welcome to experience level 20": {
+        "ascended": 9395,
+        "count": 13095
+    },
+    "Welcome to experience level 21": {
+        "ascended": 8321,
+        "count": 11419
+    },
+    "Welcome to experience level 22": {
+        "ascended": 7357,
+        "count": 9981
+    },
+    "Welcome to experience level 23": {
+        "ascended": 6548,
+        "count": 8797
+    },
+    "Welcome to experience level 24": {
+        "ascended": 5726,
+        "count": 7621
+    },
+    "Welcome to experience level 25": {
+        "ascended": 5077,
+        "count": 6693
+    },
+    "Welcome to experience level 26": {
+        "ascended": 4489,
+        "count": 5874
+    },
+    "Welcome to experience level 27": {
+        "ascended": 4015,
+        "count": 5212
+    },
+    "Welcome to experience level 28": {
+        "ascended": 3599,
+        "count": 4638
+    },
+    "Welcome to experience level 29": {
+        "ascended": 3262,
+        "count": 4191
+    },
+    "Welcome to experience level 30": {
+        "ascended": 3011,
+        "count": 3858
+    },
+    "Book of the Dead": {
+        "ascended": 17994,
+        "count": 21799
+    },
+    "Candelabrum of Invocation": {
+        "ascended": 12817,
+        "count": 16134
+    },
+    "Bell of Opening": {
+        "ascended": 17123,
+        "count": 24981
+    },
+    "Amulet of Yendor": {
+        "ascended": 18028,
+        "count": 27059
+    },
+    "wand of death": {
+        "ascended": 17930,
+        "count": 34776
+    },
+    "wand of teleportation": {
+        "ascended": 17549,
+        "count": 66984
+    },
+    "wand of secret door detection": {
+        "ascended": 14243,
+        "count": 53637
+    },
+    "wand of cancellation": {
+        "ascended": 13352,
+        "count": 37075
+    },
+    "wand of digging": {
+        "ascended": 18023,
+        "count": 152350
+    },
+    "wand of fire": {
+        "ascended": 17873,
+        "count": 85269
+    },
+    "wand of wishing": {
+        "ascended": 17749,
+        "count": 34600
+    },
+    "ring of levitation": {
+        "ascended": 16604,
+        "count": 51890
+    },
+    "ring of free action": {
+        "ascended": 15299,
+        "count": 51402
+    },
+    "ring of teleport control": {
+        "ascended": 14713,
+        "count": 51162
+    },
+    "ring of conflict": {
+        "ascended": 15214,
+        "count": 46506
+    },
+    "amulet of reflection": {
+        "ascended": 14295,
+        "count": 39507
+    },
+    "amulet of life saving": {
+        "ascended": 16492,
+        "count": 31451
+    },
+    "amulet of magical breathing": {
+        "ascended": 8865,
+        "count": 19190
+    },
+    "unicorn horn": {
+        "ascended": 18012,
+        "count": 125066
+    },
+    "towel": {
+        "ascended": 17032,
+        "count": 231432
+    },
+    "blindfold": {
+        "ascended": 17255,
+        "count": 257073
+    },
+    "candle": {
+        "ascended": 18023,
+        "count": 288395
+    },
+    "crystal ball": {
+        "ascended": 3887,
+        "count": 9481
+    },
+    "bag of holding": {
+        "ascended": 17455,
+        "count": 50385
+    },
+    "luckstone": {
+        "ascended": 17117,
+        "count": 59506
+    },
+    "scroll of gold detection": {
+        "ascended": 16958,
+        "count": 63419
+    },
+    "scroll of remove curse": {
+        "ascended": 15007,
+        "count": 85244
+    },
+    "scroll of charging": {
+        "ascended": 17432,
+        "count": 49647
+    },
+    "scroll of genocide": {
+        "ascended": 16453,
+        "count": 60757
+    },
+    "holy water": {
+        "ascended": 14443,
+        "count": 81645
+    },
+    "potion of full healing": {
+        "ascended": 17985,
+        "count": 67556
+    },
+    "lembas wafer": {
+        "ascended": 16118,
+        "count": 189985
+    },
+    "K-ration": {
+        "ascended": 17255,
+        "count": 50362
+    },
+    "C-ration": {
+        "ascended": 17170,
+        "count": 54623
+    },
+    "royal jelly": {
+        "ascended": 16254,
+        "count": 39775
+    },
+    "Orb of Detection": {
+        "ascended": 1313,
+        "count": 2093
+    },
+    "Heart of Ahriman": {
+        "ascended": 2898,
+        "count": 11699
+    },
+    "Sceptre of Might": {
+        "ascended": 1465,
+        "count": 2469
+    },
+    "Staff of Aesculapius": {
+        "ascended": 1398,
+        "count": 2872
+    },
+    "Magic Mirror of Merlin": {
+        "ascended": 1370,
+        "count": 2144
+    },
+    "Eyes of the Overworld": {
+        "ascended": 1827,
+        "count": 3299
+    },
+    "Mitre of Holiness": {
+        "ascended": 1687,
+        "count": 3431
+    },
+    "Longbow of Diana": {
+        "ascended": 974,
+        "count": 1645
+    },
+    "Master Key of Thievery": {
+        "ascended": 2393,
+        "count": 4679
+    },
+    "Tsurugi of Muramasa": {
+        "ascended": 1353,
+        "count": 2415
+    },
+    "Platinum Yendorian Express Card": {
+        "ascended": 2200,
+        "count": 3747
+    },
+    "Orb of Fate": {
+        "ascended": 3237,
+        "count": 7391
+    },
+    "Eye of the Aethiopica": {
+        "ascended": 5527,
+        "count": 12279
+    },
+    "Grayswandir": {
+        "ascended": 3332,
+        "count": 8752
+    },
+    "Werebane": {
+        "ascended": 2358,
+        "count": 6256
+    },
+    "Excalibur": {
+        "ascended": 5688,
+        "count": 46510
+    },
+    "Fire Brand": {
+        "ascended": 3748,
+        "count": 9481
+    },
+    "Frost Brand": {
+        "ascended": 4100,
+        "count": 10412
+    },
+    "silver saber": {
+        "ascended": 16602,
+        "count": 72831
+    },
+    "crysknife": {
+        "ascended": 288,
+        "count": 1298
+    },
+    "cockatrice corpse": {
+        "ascended": 17211,
+        "count": 60274
+    },
+    "cockatrice egg": {
+        "ascended": 1051,
+        "count": 2343
+    },
+    "Mjollnir": {
+        "ascended": 4512,
+        "count": 21501
+    },
+    "Magicbane": {
+        "ascended": 6374,
+        "count": 34471
+    },
+    "Vorpal Blade": {
+        "ascended": 4715,
+        "count": 12397
+    },
+    "Cleaver": {
+        "ascended": 3356,
+        "count": 13727
+    },
+    "Stormbringer": {
+        "ascended": 2553,
+        "count": 8235
+    },
+    "Snickersnee": {
+        "ascended": 2858,
+        "count": 9875
+    },
+    "Demonbane": {
+        "ascended": 5022,
+        "count": 10660
+    },
+    "cloak of magic resistance": {
+        "ascended": 11358,
+        "count": 208105
+    },
+    "cloak of protection": {
+        "ascended": 10043,
+        "count": 39525
+    },
+    "cloak of displacement": {
+        "ascended": 9485,
+        "count": 53455
+    },
+    "oilskin cloak": {
+        "ascended": 6974,
+        "count": 31070
+    },
+    "robe": {
+        "ascended": 16411,
+        "count": 149382
+    },
+    "dragon scale mail": {
+        "ascended": 17266,
+        "count": 48962
+    },
+    "silver dragon scale mail": {
+        "ascended": 11129,
+        "count": 28856
+    },
+    "gray dragon scale mail": {
+        "ascended": 7482,
+        "count": 21372
+    },
+    "speed boots": {
+        "ascended": 16669,
+        "count": 51324
+    },
+    "haste self": {
+        "ascended": 10178,
+        "count": 42156
+    },
+    "jumping boots": {
+        "ascended": 8299,
+        "count": 20390
+    },
+    "gauntlets of power": {
+        "ascended": 11918,
+        "count": 37693
+    },
+    "gauntlets of dexterity": {
+        "ascended": 9315,
+        "count": 21832
+    },
+    "leather gloves": {
+        "ascended": 15056,
+        "count": 123223
+    },
+    "helm of brilliance": {
+        "ascended": 10102,
+        "count": 21173
+    },
+    "helm of telepathy": {
+        "ascended": 3577,
+        "count": 6512
+    },
+    "helm of opposite alignment": {
+        "ascended": 7227,
+        "count": 15450
+    },
+    "elven leather helm": {
+        "ascended": 12706,
+        "count": 74898
+    },
+    "elven shield": {
+        "ascended": 8669,
+        "count": 42543
+    },
+    "shield of reflection": {
+        "ascended": 7697,
+        "count": 14488
+    },
+    "small shield": {
+        "ascended": 17832,
+        "count": 184886
+    },
+    "You are standing at the gate to Gehennom": {
+        "ascended": 17249,
+        "count": 25079
+    },
+    "Valley of the Dead": {
+        "ascended": 17545,
+        "count": 27939
+    },
+    "Moloch's Sanctum": {
+        "ascended": 12992,
+        "count": 15455
+    },
+    "You feel a strange vibration": {
+        "ascended": 18014,
+        "count": 22593
+    },
+    "Vlad the Impaler": {
+        "ascended": 17716,
+        "count": 23275
+    },
+    "Medusa": {
+        "ascended": 17557,
+        "count": 41763
+    },
+    "Asmodeus": {
+        "ascended": 17823,
+        "count": 26649
+    },
+    "Juiblex": {
+        "ascended": 17801,
+        "count": 28331
+    },
+    "Baalzebub": {
+        "ascended": 17602,
+        "count": 23711
+    },
+    "Orcus": {
+        "ascended": 17896,
+        "count": 24028
+    },
+    "Wizard of Yendor": {
+        "ascended": 18024,
+        "count": 25049
+    },
+    "high priest of Moloch": {
+        "ascended": 7463,
+        "count": 8975
+    },
+    "Demogorgon": {
+        "ascended": 690,
+        "count": 1888
+    },
+    "Dispater": {
+        "ascended": 858,
+        "count": 1365
+    },
+    "Geryon": {
+        "ascended": 964,
+        "count": 1869
+    },
+    "Pestilence": {
+        "ascended": 13643,
+        "count": 15313
+    },
+    "Famine": {
+        "ascended": 14105,
+        "count": 15663
+    },
+    "Death": {
+        "ascended": 14432,
+        "count": 27266
+    },
+    "Master Kaen": {
+        "ascended": 1031,
+        "count": 2169
+    },
+    "Yeenoghu": {
+        "ascended": 6699,
+        "count": 13605
+    },
+    "high priest": {
+        "ascended": 17933,
+        "count": 21298
+    },
+    "Grand Master": {
+        "ascended": 1028,
+        "count": 6135
+    },
+    "Arch Priest": {
+        "ascended": 1209,
+        "count": 3569
+    },
+    "arch-lich": {
+        "ascended": 16380,
+        "count": 38428
+    },
+    "Archon": {
+        "ascended": 6879,
+        "count": 15423
+    },
+    "mail daemon": {
+        "ascended": 221,
+        "count": 1623
+    },
+    "Master of Thieves": {
+        "ascended": 2352,
+        "count": 4492
+    },
+    "Cyclops": {
+        "ascended": 1029,
+        "count": 1715
+    },
+    "Neferet the Green": {
+        "ascended": 3406,
+        "count": 12502
+    },
+    "Norn": {
+        "ascended": 2344,
+        "count": 15776
+    },
+    "Lord Sato": {
+        "ascended": 1326,
+        "count": 4257
+    },
+    "King Arthur": {
+        "ascended": 1021,
+        "count": 2642
+    },
+    "Chromatic Dragon": {
+        "ascended": 879,
+        "count": 1356
+    },
+    "Nalzok": {
+        "ascended": 1208,
+        "count": 2155
+    },
+    "Minion of Huhetotl": {
+        "ascended": 1205,
+        "count": 1825
+    },
+    "kraken": {
+        "ascended": 17071,
+        "count": 24609
+    },
+    "Croesus": {
+        "ascended": 5990,
+        "count": 15379
+    },
+    "mastodon": {
+        "ascended": 14030,
+        "count": 28697
+    },
+    "Shaman Karnov": {
+        "ascended": 879,
+        "count": 1906
+    },
+    "Pelias": {
+        "ascended": 1305,
+        "count": 4639
+    },
+    "Orion": {
+        "ascended": 930,
+        "count": 2836
+    },
+    "Lord Carnarvon": {
+        "ascended": 1205,
+        "count": 4272
+    },
+    "Hippocrates": {
+        "ascended": 1028,
+        "count": 2803
+    },
+    "Twoflower": {
+        "ascended": 1416,
+        "count": 3605
+    },
+    "Thoth Amon": {
+        "ascended": 1273,
+        "count": 2122
+    },
+    "Ixoth": {
+        "ascended": 1021,
+        "count": 1638
+    },
+    "iron golem": {
+        "ascended": 15864,
+        "count": 32591
+    },
+    "ki-rin": {
+        "ascended": 6362,
+        "count": 14467
+    },
+    "master lich": {
+        "ascended": 17892,
+        "count": 44788
+    },
+    "balrog": {
+        "ascended": 15350,
+        "count": 28686
+    },
+    "titan": {
+        "ascended": 17770,
+        "count": 54179
+    },
+    "yellow dragon": {
+        "ascended": 17201,
+        "count": 43855
+    },
+    "white dragon": {
+        "ascended": 17360,
+        "count": 42993
+    },
+    "silver dragon": {
+        "ascended": 17377,
+        "count": 55745
+    },
+    "red dragon": {
+        "ascended": 17793,
+        "count": 44982
+    },
+    "orange dragon": {
+        "ascended": 16334,
+        "count": 41412
+    },
+    "green dragon": {
+        "ascended": 17189,
+        "count": 43642
+    },
+    "gray dragon": {
+        "ascended": 16949,
+        "count": 52096
+    },
+    "blue dragon": {
+        "ascended": 17439,
+        "count": 43298
+    },
+    "black dragon": {
+        "ascended": 17718,
+        "count": 46371
+    },
+    "Master Assassin": {
+        "ascended": 946,
+        "count": 1345
+    },
+    "Dark One": {
+        "ascended": 3399,
+        "count": 6680
+    },
+    "storm giant": {
+        "ascended": 16224,
+        "count": 32911
+    },
+    "Ashikaga Takauji": {
+        "ascended": 1326,
+        "count": 2451
+    },
+    "Lord Surtur": {
+        "ascended": 2348,
+        "count": 8436
+    },
+    "Angel": {
+        "ascended": 17941,
+        "count": 28931
+    },
+    "master mind flayer": {
+        "ascended": 16949,
+        "count": 41116
+    },
+    "jabberwock": {
+        "ascended": 17301,
+        "count": 38082
+    },
+    "glass golem": {
+        "ascended": 14225,
+        "count": 29283
+    },
+    "demilich": {
+        "ascended": 17891,
+        "count": 40791
+    },
+    "minotaur": {
+        "ascended": 18016,
+        "count": 40003
+    },
+    "Scorpius": {
+        "ascended": 927,
+        "count": 1583
+    },
+    "purple worm": {
+        "ascended": 17582,
+        "count": 54842
+    },
+    "Nazgul": {
+        "ascended": 15199,
+        "count": 30927
+    },
+    "pit fiend": {
+        "ascended": 17642,
+        "count": 32321
+    },
+    "Olog-hai": {
+        "ascended": 17060,
+        "count": 39251
+    },
+    "guardian naga": {
+        "ascended": 15685,
+        "count": 113447
+    },
+    "stone golem": {
+        "ascended": 17029,
+        "count": 38030
+    },
+    "nalfeshnee": {
+        "ascended": 17043,
+        "count": 31367
+    },
+    "baluchitherium": {
+        "ascended": 17471,
+        "count": 42129
+    },
+    "sandestin": {
+        "ascended": 1363,
+        "count": 7598
+    },
+    "aligned priest": {
+        "ascended": 5223,
+        "count": 7753
+    },
+    "shopkeeper": {
+        "ascended": 13372,
+        "count": 175026
+    },
+    "vampire lord": {
+        "ascended": 18022,
+        "count": 50450
+    },
+    "skeleton": {
+        "ascended": 17892,
+        "count": 46877
+    },
+    "shade": {
+        "ascended": 17874,
+        "count": 24173
+    },
+    "ice devil": {
+        "ascended": 17408,
+        "count": 32711
+    },
+    "disenchanter": {
+        "ascended": 17621,
+        "count": 45666
+    },
+    "hell hound": {
+        "ascended": 17950,
+        "count": 43764
+    },
+    "guard": {
+        "ascended": 17984,
+        "count": 721577
+    },
+    "captain": {
+        "ascended": 17993,
+        "count": 182690
+    },
+    "prisoner": {
+        "ascended": 2818,
+        "count": 5318
+    },
+    "trapper": {
+        "ascended": 16228,
+        "count": 39465
+    },
+    "lich": {
+        "ascended": 18020,
+        "count": 1112182
+    },
+    "frost giant": {
+        "ascended": 15033,
+        "count": 38240
+    },
+    "ettin": {
+        "ascended": 18021,
+        "count": 221892
+    },
+    "Oracle": {
+        "ascended": 3738,
+        "count": 40117
+    },
+    "bone devil": {
+        "ascended": 17562,
+        "count": 33611
+    },
+    "baby yellow dragon": {
+        "ascended": 4869,
+        "count": 15812
+    },
+    "baby white dragon": {
+        "ascended": 4438,
+        "count": 14494
+    },
+    "baby silver dragon": {
+        "ascended": 4524,
+        "count": 15524
+    },
+    "baby red dragon": {
+        "ascended": 4502,
+        "count": 14883
+    },
+    "baby orange dragon": {
+        "ascended": 4198,
+        "count": 14315
+    },
+    "baby green dragon": {
+        "ascended": 4265,
+        "count": 14331
+    },
+    "baby gray dragon": {
+        "ascended": 4488,
+        "count": 15089
+    },
+    "baby blue dragon": {
+        "ascended": 4527,
+        "count": 14825
+    },
+    "baby black dragon": {
+        "ascended": 4481,
+        "count": 15026
+    },
+    "titanothere": {
+        "ascended": 17289,
+        "count": 43729
+    },
+    "mind flayer": {
+        "ascended": 17670,
+        "count": 59812
+    },
+    "water troll": {
+        "ascended": 5230,
+        "count": 12081
+    },
+    "nurse": {
+        "ascended": 17694,
+        "count": 47095
+    },
+    "golden naga": {
+        "ascended": 16769,
+        "count": 117828
+    },
+    "vampire": {
+        "ascended": 18023,
+        "count": 124202
+    },
+    "Aleax": {
+        "ascended": 12862,
+        "count": 35403
+    },
+    "hezrou": {
+        "ascended": 17491,
+        "count": 33544
+    },
+    "clay golem": {
+        "ascended": 15328,
+        "count": 37195
+    },
+    "ghost": {
+        "ascended": 18021,
+        "count": 179779
+    },
+    "queen bee": {
+        "ascended": 16066,
+        "count": 41252
+    },
+    "watch captain": {
+        "ascended": 13790,
+        "count": 136989
+    },
+    "valkyrie": {
+        "ascended": 12187,
+        "count": 40192
+    },
+    "tourist": {
+        "ascended": 10091,
+        "count": 22669
+    },
+    "samurai": {
+        "ascended": 12413,
+        "count": 46551
+    },
+    "rogue": {
+        "ascended": 9245,
+        "count": 25065
+    },
+    "lieutenant": {
+        "ascended": 17933,
+        "count": 46753
+    },
+    "knight": {
+        "ascended": 14122,
+        "count": 30646
+    },
+    "black pudding": {
+        "ascended": 16968,
+        "count": 61949
+    },
+    "barbarian": {
+        "ascended": 10454,
+        "count": 23807
+    },
+    "archeologist": {
+        "ascended": 9131,
+        "count": 19776
+    },
+    "wizard": {
+        "ascended": 18000,
+        "count": 346545
+    },
+    "ranger": {
+        "ascended": 9908,
+        "count": 40807
+    },
+    "priestess": {
+        "ascended": 18005,
+        "count": 145329
+    },
+    "priest": {
+        "ascended": 18025,
+        "count": 253587
+    },
+    "healer": {
+        "ascended": 8308,
+        "count": 16268
+    },
+    "elf": {
+        "ascended": 18025,
+        "count": 599983
+    },
+    "cavewoman": {
+        "ascended": 6407,
+        "count": 10699
+    },
+    "caveman": {
+        "ascended": 6415,
+        "count": 11598
+    },
+    "lurker above": {
+        "ascended": 16544,
+        "count": 42732
+    },
+    "ice troll": {
+        "ascended": 15695,
+        "count": 42732
+    },
+    "rock troll": {
+        "ascended": 17821,
+        "count": 47024
+    },
+    "umber hulk": {
+        "ascended": 17833,
+        "count": 49059
+    },
+    "salamander": {
+        "ascended": 17468,
+        "count": 30617
+    },
+    "fire giant": {
+        "ascended": 17705,
+        "count": 49861
+    },
+    "monk": {
+        "ascended": 17042,
+        "count": 215277
+    },
+    "winged gargoyle": {
+        "ascended": 17157,
+        "count": 45069
+    },
+    "water demon": {
+        "ascended": 8207,
+        "count": 61290
+    },
+    "Elvenking": {
+        "ascended": 17949,
+        "count": 47955
+    },
+    "ogre king": {
+        "ascended": 17893,
+        "count": 53439
+    },
+    "doppelganger": {
+        "ascended": 6097,
+        "count": 17772
+    },
+    "zruty": {
+        "ascended": 17618,
+        "count": 51469
+    },
+    "giant mimic": {
+        "ascended": 17852,
+        "count": 111694
+    },
+    "couatl": {
+        "ascended": 16455,
+        "count": 44898
+    },
+    "marilith": {
+        "ascended": 17033,
+        "count": 32439
+    },
+    "vrock": {
+        "ascended": 17595,
+        "count": 34388
+    },
+    "xorn": {
+        "ascended": 18017,
+        "count": 58534
+    },
+    "elf-lord": {
+        "ascended": 17740,
+        "count": 52409
+    },
+    "electric eel": {
+        "ascended": 15724,
+        "count": 28055
+    },
+    "flesh golem": {
+        "ascended": 16144,
+        "count": 46882
+    },
+    "barbed devil": {
+        "ascended": 17997,
+        "count": 34752
+    },
+    "hill giant": {
+        "ascended": 17545,
+        "count": 51416
+    },
+    "erinys": {
+        "ascended": 16920,
+        "count": 30667
+    },
+    "fire vortex": {
+        "ascended": 17437,
+        "count": 30767
+    },
+    "fire elemental": {
+        "ascended": 17928,
+        "count": 51913
+    },
+    "black naga": {
+        "ascended": 17303,
+        "count": 124569
+    },
+    "water elemental": {
+        "ascended": 17916,
+        "count": 57532
+    },
+    "earth elemental": {
+        "ascended": 17897,
+        "count": 52496
+    },
+    "air elemental": {
+        "ascended": 18017,
+        "count": 52932
+    },
+    "sergeant": {
+        "ascended": 17885,
+        "count": 54591
+    },
+    "giant mummy": {
+        "ascended": 17198,
+        "count": 49672
+    },
+    "cobra": {
+        "ascended": 17748,
+        "count": 53525
+    },
+    "long worm": {
+        "ascended": 17576,
+        "count": 79683
+    },
+    "horned devil": {
+        "ascended": 17937,
+        "count": 36013
+    },
+    "xan": {
+        "ascended": 17951,
+        "count": 89893
+    },
+    "wumpus": {
+        "ascended": 16155,
+        "count": 54235
+    },
+    "stalker": {
+        "ascended": 17989,
+        "count": 68613
+    },
+    "large mimic": {
+        "ascended": 17566,
+        "count": 117399
+    },
+    "giant zombie": {
+        "ascended": 17982,
+        "count": 60265
+    },
+    "baby purple worm": {
+        "ascended": 7472,
+        "count": 27995
+    },
+    "baby long worm": {
+        "ascended": 8398,
+        "count": 38806
+    },
+    "steam vortex": {
+        "ascended": 17899,
+        "count": 32029
+    },
+    "glass piercer": {
+        "ascended": 15189,
+        "count": 46643
+    },
+    "shark": {
+        "ascended": 17696,
+        "count": 39816
+    },
+    "winter wolf": {
+        "ascended": 17810,
+        "count": 115742
+    },
+    "hell hound pup": {
+        "ascended": 16406,
+        "count": 31676
+    },
+    "energy vortex": {
+        "ascended": 17891,
+        "count": 56655
+    },
+    "warhorse": {
+        "ascended": 17664,
+        "count": 73674
+    },
+    "troll": {
+        "ascended": 18022,
+        "count": 91532
+    },
+    "ogre lord": {
+        "ascended": 17835,
+        "count": 64101
+    },
+    "sasquatch": {
+        "ascended": 14336,
+        "count": 52027
+    },
+    "pit viper": {
+        "ascended": 17734,
+        "count": 58536
+    },
+    "quantum mechanic": {
+        "ascended": 17889,
+        "count": 73038
+    },
+    "mountain centaur": {
+        "ascended": 17455,
+        "count": 111937
+    },
+    "green slime": {
+        "ascended": 16080,
+        "count": 31783
+    },
+    "cockatrice": {
+        "ascended": 18000,
+        "count": 106962
+    },
+    "stone giant": {
+        "ascended": 17376,
+        "count": 65794
+    },
+    "giant": {
+        "ascended": 18024,
+        "count": 719842
+    },
+    "succubus": {
+        "ascended": 17592,
+        "count": 72884
+    },
+    "incubus": {
+        "ascended": 17612,
+        "count": 70341
+    },
+    "wraith": {
+        "ascended": 18017,
+        "count": 83685
+    },
+    "djinni": {
+        "ascended": 16820,
+        "count": 57392
+    },
+    "gargoyle": {
+        "ascended": 17936,
+        "count": 84197
+    },
+    "wood golem": {
+        "ascended": 16155,
+        "count": 61388
+    },
+    "warg": {
+        "ascended": 17734,
+        "count": 77248
+    },
+    "small mimic": {
+        "ascended": 17977,
+        "count": 340895
+    },
+    "ettin mummy": {
+        "ascended": 17457,
+        "count": 72412
+    },
+    "shocking sphere": {
+        "ascended": 17600,
+        "count": 77527
+    },
+    "freezing sphere": {
+        "ascended": 16567,
+        "count": 76121
+    },
+    "flaming sphere": {
+        "ascended": 17660,
+        "count": 77704
+    },
+    "ochre jelly": {
+        "ascended": 17742,
+        "count": 74923
+    },
+    "dwarf king": {
+        "ascended": 15819,
+        "count": 73968
+    },
+    "red naga": {
+        "ascended": 17758,
+        "count": 134108
+    },
+    "python": {
+        "ascended": 16876,
+        "count": 65544
+    },
+    "pyrolisk": {
+        "ascended": 16739,
+        "count": 67209
+    },
+    "watchman": {
+        "ascended": 16908,
+        "count": 216769
+    },
+    "soldier": {
+        "ascended": 18020,
+        "count": 173386
+    },
+    "Grey-elf": {
+        "ascended": 17694,
+        "count": 74697
+    },
+    "leocrotta": {
+        "ascended": 17847,
+        "count": 83688
+    },
+    "gelatinous cube": {
+        "ascended": 17693,
+        "count": 78115
+    },
+    "carnivorous ape": {
+        "ascended": 17393,
+        "count": 68758
+    },
+    "tiger": {
+        "ascended": 17926,
+        "count": 129958
+    },
+    "guide": {
+        "ascended": 1879,
+        "count": 3317
+    },
+    "apprentice": {
+        "ascended": 3371,
+        "count": 7249
+    },
+    "acolyte": {
+        "ascended": 1151,
+        "count": 2169
+    },
+    "rust monster": {
+        "ascended": 17964,
+        "count": 84020
+    },
+    "scorpion": {
+        "ascended": 17663,
+        "count": 76513
+    },
+    "abbot": {
+        "ascended": 952,
+        "count": 2314
+    },
+    "forest centaur": {
+        "ascended": 17561,
+        "count": 128448
+    },
+    "gremlin": {
+        "ascended": 17891,
+        "count": 78080
+    },
+    "giant eel": {
+        "ascended": 17706,
+        "count": 40389
+    },
+    "chickatrice": {
+        "ascended": 17090,
+        "count": 87119
+    },
+    "owlbear": {
+        "ascended": 17932,
+        "count": 118672
+    },
+    "barrow wight": {
+        "ascended": 17097,
+        "count": 83651
+    },
+    "tengu": {
+        "ascended": 17744,
+        "count": 120441
+    },
+    "large dog": {
+        "ascended": 16944,
+        "count": 116108
+    },
+    "large cat": {
+        "ascended": 16949,
+        "count": 133406
+    },
+    "ice vortex": {
+        "ascended": 15346,
+        "count": 82369
+    },
+    "black light": {
+        "ascended": 15511,
+        "count": 44106
+    },
+    "leather golem": {
+        "ascended": 16441,
+        "count": 80024
+    },
+    "human mummy": {
+        "ascended": 17432,
+        "count": 79833
+    },
+    "ettin zombie": {
+        "ascended": 17980,
+        "count": 86511
+    },
+    "elf mummy": {
+        "ascended": 17385,
+        "count": 78746
+    },
+    "crocodile": {
+        "ascended": 17456,
+        "count": 146533
+    },
+    "chameleon": {
+        "ascended": 12928,
+        "count": 49966
+    },
+    "mumak": {
+        "ascended": 16640,
+        "count": 86156
+    },
+    "warrior": {
+        "ascended": 4333,
+        "count": 11880
+    },
+    "vampire bat": {
+        "ascended": 18012,
+        "count": 106209
+    },
+    "thug": {
+        "ascended": 895,
+        "count": 1571
+    },
+    "roshi": {
+        "ascended": 1201,
+        "count": 2423
+    },
+    "page": {
+        "ascended": 17598,
+        "count": 26326
+    },
+    "orc-captain": {
+        "ascended": 17043,
+        "count": 88824
+    },
+    "ninja": {
+        "ascended": 1987,
+        "count": 15197
+    },
+    "winter wolf cub": {
+        "ascended": 16979,
+        "count": 96579
+    },
+    "giant spider": {
+        "ascended": 17997,
+        "count": 164300
+    },
+    "student": {
+        "ascended": 3881,
+        "count": 7257
+    },
+    "ogre": {
+        "ascended": 18014,
+        "count": 109794
+    },
+    "neanderthal": {
+        "ascended": 837,
+        "count": 1324
+    },
+    "hunter": {
+        "ascended": 925,
+        "count": 2581
+    },
+    "horse": {
+        "ascended": 17984,
+        "count": 182252
+    },
+    "Green-elf": {
+        "ascended": 17570,
+        "count": 93084
+    },
+    "chieftain": {
+        "ascended": 1173,
+        "count": 2443
+    },
+    "attendant": {
+        "ascended": 818,
+        "count": 1352
+    },
+    "yeti": {
+        "ascended": 17706,
+        "count": 105308
+    },
+    "panther": {
+        "ascended": 16791,
+        "count": 86329
+    },
+    "lynx": {
+        "ascended": 16806,
+        "count": 86061
+    },
+    "werewolf": {
+        "ascended": 16394,
+        "count": 99314
+    },
+    "water moccasin": {
+        "ascended": 9322,
+        "count": 66193
+    },
+    "quasit": {
+        "ascended": 17666,
+        "count": 92420
+    },
+    "iron piercer": {
+        "ascended": 17070,
+        "count": 106055
+    },
+    "spotted jelly": {
+        "ascended": 14943,
+        "count": 78092
+    },
+    "gnome king": {
+        "ascended": 17611,
+        "count": 178455
+    },
+    "quivering blob": {
+        "ascended": 17500,
+        "count": 119832
+    },
+    "wolf": {
+        "ascended": 18017,
+        "count": 265218
+    },
+    "piranha": {
+        "ascended": 16896,
+        "count": 26574
+    },
+    "orc mummy": {
+        "ascended": 17383,
+        "count": 108324
+    },
+    "lizard": {
+        "ascended": 17987,
+        "count": 211345
+    },
+    "gold golem": {
+        "ascended": 16558,
+        "count": 108749
+    },
+    "giant beetle": {
+        "ascended": 17994,
+        "count": 154739
+    },
+    "dwarf mummy": {
+        "ascended": 17386,
+        "count": 107580
+    },
+    "brown pudding": {
+        "ascended": 16860,
+        "count": 104510
+    },
+    "dust vortex": {
+        "ascended": 17784,
+        "count": 138047
+    },
+    "white unicorn": {
+        "ascended": 16756,
+        "count": 121233
+    },
+    "gray unicorn": {
+        "ascended": 16346,
+        "count": 100304
+    },
+    "dwarf lord": {
+        "ascended": 17238,
+        "count": 153743
+    },
+    "black unicorn": {
+        "ascended": 15995,
+        "count": 86607
+    },
+    "plains centaur": {
+        "ascended": 17854,
+        "count": 202940
+    },
+    "snake": {
+        "ascended": 17981,
+        "count": 363015
+    },
+    "Woodland-elf": {
+        "ascended": 17556,
+        "count": 123614
+    },
+    "raven": {
+        "ascended": 17778,
+        "count": 138858
+    },
+    "Kop Kaptain": {
+        "ascended": 2144,
+        "count": 6456
+    },
+    "rope golem": {
+        "ascended": 16507,
+        "count": 109085
+    },
+    "jaguar": {
+        "ascended": 17656,
+        "count": 141583
+    },
+    "ape": {
+        "ascended": 18024,
+        "count": 635336
+    },
+    "soldier ant": {
+        "ascended": 17973,
+        "count": 158487
+    },
+    "fire ant": {
+        "ascended": 17819,
+        "count": 125275
+    },
+    "blue jelly": {
+        "ascended": 17095,
+        "count": 138922
+    },
+    "yellow light": {
+        "ascended": 17938,
+        "count": 222251
+    },
+    "housecat": {
+        "ascended": 16973,
+        "count": 227466
+    },
+    "dog": {
+        "ascended": 17984,
+        "count": 613104
+    },
+    "dingo": {
+        "ascended": 16759,
+        "count": 151335
+    },
+    "human zombie": {
+        "ascended": 17988,
+        "count": 147044
+    },
+    "gnome mummy": {
+        "ascended": 17367,
+        "count": 147366
+    },
+    "orc shaman": {
+        "ascended": 16878,
+        "count": 133311
+    },
+    "gnomish wizard": {
+        "ascended": 17916,
+        "count": 317529
+    },
+    "violet fungus": {
+        "ascended": 17493,
+        "count": 161938
+    },
+    "jellyfish": {
+        "ascended": 16243,
+        "count": 29840
+    },
+    "Uruk-hai": {
+        "ascended": 17255,
+        "count": 162067
+    },
+    "Mordor orc": {
+        "ascended": 17011,
+        "count": 136437
+    },
+    "Kop Lieutenant": {
+        "ascended": 2420,
+        "count": 11108
+    },
+    "bugbear": {
+        "ascended": 17804,
+        "count": 187053
+    },
+    "killer bee": {
+        "ascended": 18007,
+        "count": 214955
+    },
+    "wood nymph": {
+        "ascended": 17254,
+        "count": 152310
+    },
+    "water nymph": {
+        "ascended": 17537,
+        "count": 187481
+    },
+    "mountain nymph": {
+        "ascended": 17254,
+        "count": 152969
+    },
+    "lemure": {
+        "ascended": 15546,
+        "count": 30949
+    },
+    "ghoul": {
+        "ascended": 17947,
+        "count": 142838
+    },
+    "leprechaun": {
+        "ascended": 17857,
+        "count": 252341
+    },
+    "fog cloud": {
+        "ascended": 17809,
+        "count": 210561
+    },
+    "woodchuck": {
+        "ascended": 2588,
+        "count": 7222
+    },
+    "rock mole": {
+        "ascended": 17481,
+        "count": 241988
+    },
+    "imp": {
+        "ascended": 17887,
+        "count": 276063
+    },
+    "gnome lord": {
+        "ascended": 17962,
+        "count": 560503
+    },
+    "pony": {
+        "ascended": 17524,
+        "count": 296368
+    },
+    "straw golem": {
+        "ascended": 16383,
+        "count": 186440
+    },
+    "rock piercer": {
+        "ascended": 17754,
+        "count": 245759
+    },
+    "red naga hatchling": {
+        "ascended": 11759,
+        "count": 101823
+    },
+    "paper golem": {
+        "ascended": 16525,
+        "count": 185924
+    },
+    "kobold mummy": {
+        "ascended": 17347,
+        "count": 185361
+    },
+    "guardian naga hatchling": {
+        "ascended": 11277,
+        "count": 99961
+    },
+    "gray ooze": {
+        "ascended": 17554,
+        "count": 214350
+    },
+    "golden naga hatchling": {
+        "ascended": 11450,
+        "count": 100562
+    },
+    "elf zombie": {
+        "ascended": 17962,
+        "count": 186718
+    },
+    "black naga hatchling": {
+        "ascended": 11877,
+        "count": 102619
+    },
+    "baby crocodile": {
+        "ascended": 11933,
+        "count": 101935
+    },
+    "kobold shaman": {
+        "ascended": 16990,
+        "count": 190647
+    },
+    "Kop Sergeant": {
+        "ascended": 1610,
+        "count": 14608
+    },
+    "hill orc": {
+        "ascended": 17798,
+        "count": 267733
+    },
+    "dwarf": {
+        "ascended": 18020,
+        "count": 647101
+    },
+    "giant ant": {
+        "ascended": 18009,
+        "count": 321105
+    },
+    "centipede": {
+        "ascended": 16498,
+        "count": 179155
+    },
+    "wererat": {
+        "ascended": 15495,
+        "count": 230843
+    },
+    "werejackal": {
+        "ascended": 15495,
+        "count": 229173
+    },
+    "rothe": {
+        "ascended": 17910,
+        "count": 343014
+    },
+    "rabid rat": {
+        "ascended": 16587,
+        "count": 204333
+    },
+    "monkey": {
+        "ascended": 16756,
+        "count": 209096
+    },
+    "kobold lord": {
+        "ascended": 16775,
+        "count": 244230
+    },
+    "giant bat": {
+        "ascended": 17617,
+        "count": 357674
+    },
+    "little dog": {
+        "ascended": 16783,
+        "count": 476359
+    },
+    "kitten": {
+        "ascended": 16950,
+        "count": 759573
+    },
+    "homunculus": {
+        "ascended": 17265,
+        "count": 309746
+    },
+    "orc zombie": {
+        "ascended": 17946,
+        "count": 245114
+    },
+    "iguana": {
+        "ascended": 17924,
+        "count": 498298
+    },
+    "floating eye": {
+        "ascended": 17936,
+        "count": 461378
+    },
+    "dwarf zombie": {
+        "ascended": 17953,
+        "count": 244899
+    },
+    "orc": {
+        "ascended": 18025,
+        "count": 849929
+    },
+    "Keystone Kop": {
+        "ascended": 3083,
+        "count": 24582
+    },
+    "hobgoblin": {
+        "ascended": 17847,
+        "count": 345939
+    },
+    "gnome": {
+        "ascended": 18019,
+        "count": 772782
+    },
+    "manes": {
+        "ascended": 16097,
+        "count": 220761
+    },
+    "garter snake": {
+        "ascended": 16937,
+        "count": 261831
+    },
+    "cave spider": {
+        "ascended": 17527,
+        "count": 339293
+    },
+    "shrieker": {
+        "ascended": 16331,
+        "count": 309781
+    },
+    "large kobold": {
+        "ascended": 16688,
+        "count": 342961
+    },
+    "hobbit": {
+        "ascended": 17905,
+        "count": 633661
+    },
+    "gas spore": {
+        "ascended": 15760,
+        "count": 304869
+    },
+    "red mold": {
+        "ascended": 15830,
+        "count": 282171
+    },
+    "green mold": {
+        "ascended": 15217,
+        "count": 273246
+    },
+    "brown mold": {
+        "ascended": 15607,
+        "count": 279838
+    },
+    "acid blob": {
+        "ascended": 17564,
+        "count": 443976
+    },
+    "yellow mold": {
+        "ascended": 16990,
+        "count": 404781
+    },
+    "gnome zombie": {
+        "ascended": 17939,
+        "count": 334315
+    },
+    "giant rat": {
+        "ascended": 17458,
+        "count": 527189
+    },
+    "gecko": {
+        "ascended": 17904,
+        "count": 725417
+    },
+    "coyote": {
+        "ascended": 16278,
+        "count": 367191
+    },
+    "human": {
+        "ascended": 18026,
+        "count": 1010434
+    },
+    "bat": {
+        "ascended": 18025,
+        "count": 602953
+    },
+    "kobold": {
+        "ascended": 18015,
+        "count": 1017827
+    },
+    "goblin": {
+        "ascended": 17962,
+        "count": 972541
+    },
+    "lichen": {
+        "ascended": 17938,
+        "count": 1109338
+    },
+    "fox": {
+        "ascended": 16684,
+        "count": 706219
+    },
+    "sewer rat": {
+        "ascended": 16793,
+        "count": 725241
+    },
+    "newt": {
+        "ascended": 17928,
+        "count": 1195852
+    },
+    "kobold zombie": {
+        "ascended": 17952,
+        "count": 646626
+    },
+    "jackal": {
+        "ascended": 17935,
+        "count": 1129730
+    },
+    "grid bug": {
+        "ascended": 17880,
+        "count": 1073734
+    },
+    "You ascend t": {
+        "ascended": 18028,
+        "count": 18028
+    }
+}
